@@ -1,0 +1,89 @@
+/* --- RESET ET STYLES DE BASE --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    front-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- FLEXBOX 1 : EN-TETE & NAVIGATION --- */
+header {
+    background-color: #1b3b6f;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex; /* ACtive Flexbox */
+    justify-content: space-between; /* Ecarte le logo et le menu aux extrémités */
+    align-items: center; /* Aligne le logo et le menu verticalement */
+    flex-wrap: wrap; /* S'adapte sur un petit ecran */
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex; /* Active Flexbox pour aligner les liens horizontalement */
+    list-style: none;
+    gap: 20px; /* Espace entre chaque liens */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e3a857;
+}
+
+/* --- FLEXBOX 2 : CONTENU PRINCIPAL & CARTES --- */
+.container {
+    flex: 1; /* Permet au main de prendre tout l'espace disponible */
+    display: flex; /* Active Flexbox pour les cartes */
+    flex-wrap: wrap; /* PERMET LE RETOUR A LA LIGNE (Responsiveness) */
+    justify-content: center; /* Centre les cartes horizontalement */
+    align-items: stretch; /* Donne la meme hauteur à toutes les cartes */
+    gap: 20px; /* Espace entre les cartes */
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Style des cartes */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    /* Propriété clé de Flexbox pour l'élasticité : */
+    flex: 1 1 280px; /* S'agrandit, se rétrécit, avec une largeur de base de 280px */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* --- FLEXBOX 3 : OIED DE PAGE --- */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
